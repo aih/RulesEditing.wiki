@@ -19,7 +19,9 @@ The method is as follows:
   wdiff = diff --word-diff=color --unified=1
 ```
 4. For each commit, add a title and explanation of the changes. Upon each new commit run:
+
     a. ```git wdiff 2012Rules.docx > changes.diff``` (Converts to pandoc and then runs a word-based diff)
+    
     b. ```ansi-to-html -ntrue changes.diff>changes.html``` (Converts the changes.diff file to html)
 
 5. To create a history of all changes run:
